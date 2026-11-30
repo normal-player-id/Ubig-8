@@ -1,0 +1,71 @@
+[
+    {
+        "nama" : "Profil Pribadi",
+        "kategori" : "HTML",
+        "deskripsi" : "Website profil pribadi",
+        "link_des" : "link??? ini aja di web nya",
+        "link" : ""
+    },
+    {
+        "nama": "tictactoe + AI",
+        "kategori": "JavaScript",
+        "deskripsi": "game tictactoe dengan AI ultra dan gua bikin di hp",
+        "link_des": "tictaktoe",
+        "link": "https://normal-player-id.github.io/tik-tak-toeek/"
+    },
+    {
+        "nama": "Tabel Jadwal pelajaran",
+        "kategori": "HTML",
+        "deskripsi": "Website tabel jadwal cuma tugas sekolah tapi jadi ubnormal",
+        "link_des": "jadwal pelajaran rada overkill",
+        "link": "https://normal-player-id.github.io/jatwal-pelajaran/"
+    },
+    {
+        "nama": "Portofolio Responsif",
+        "kategori": "CSS",
+        "deskripsi": "Website dengan desain responsif atau ini web",
+        "link_des": "ini web nya",
+        "link": ""
+    },
+    {
+        "nama": "Lima Soal Logika",
+        "kategori": "JavaScript",
+        "deskripsi": "Kumpulan soal logika tugas tapi malah jadi ada gui nya padahal cuma perlu console.log",
+        "link_des": "lima soal logika kali ini di vercel karena di suruh",
+        "link": "https://ubig-5.vercel.app/"
+    },
+    {
+        "nama": "script random Python",
+        "kategori": "Py",
+        "deskripsi": "cuma sekumpulan script random yang gua bikin di terminux hp",
+        "link_des": "script random py",
+        "link": "https://github.com/normal-player-id/Project-gabut-python"
+    },
+    {
+        "nama": "X",
+        "kategori": "Godot",
+        "deskripsi": "script godot engine yang gua bikin di hp",
+        "link_des": "script doang",
+        "link": "https://github.com/normal-player-id/X-InProgress"
+    },
+    {
+        "nama": "script random C#",
+        "kategori": "C#",
+        "deskripsi": "cuma sekumpulan script yang gua bikin di terminux hp",
+        "link_des":"script random C#",
+        "link": "https://github.com/normal-player-id/CS-gabut"
+    },
+    {
+        "nama": "idk",
+        "kategori": "Unity",
+        "deskripsi": "first makek unity",
+        "link_des": "script doang",
+        "link": "https://github.com/normal-player-id/first-Unity"
+    },
+    {
+        "nama": "esp32 local chat",
+        "kategori": "IoT",
+        "link_des": "project random lagi",
+        "link": "https://github.com/normal-player-id/esp32-local-chat"
+    }
+]
